@@ -19,6 +19,7 @@
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--branco);color:var(--texto);font-family:Jost,system-ui,sans-serif;font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{max-width:100%;height:auto;display:block}
+picture{display:contents}
 a{color:inherit}
 h1,h2,h3,p{margin:0}
 .wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 24px}
@@ -198,7 +199,7 @@ h1,h2,h3,p{margin:0}
   .janela-grid{grid-template-columns:1fr}
   .janela-txt{margin-left:0}
   .janela-txt{padding:48px 24px}
-  .janela{min-height:48vh}
+  .janela{min-height:48vh;background-image:var(--janela-img-m,var(--janela-img))}
 }
 
 /* ---------- Áreas de atuação ---------- */

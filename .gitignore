@@ -1,0 +1,10 @@
+# Variáveis de ambiente e segredos
+.env
+.env.*
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Dependências
+node_modules/
