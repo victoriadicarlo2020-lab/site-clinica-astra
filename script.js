@@ -1,7 +1,5 @@
 /* Clínica Astra · interações da prévia (sem dependências) */
 (function () {
-  var doc = document.documentElement;
-  doc.classList.add('js');
   var reduzMovimento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* ---------- Cabeçalho: transparente → verde ao rolar ---------- */
